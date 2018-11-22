@@ -17,3 +17,7 @@ According [PHP rules](http://php.net/manual/en/language.types.string.php#languag
 Accorting to [PHP DateTime formats](http://php.net/manual/en/datetime.formats.php).
 
 ### To array
+
+## Operations
+
+
