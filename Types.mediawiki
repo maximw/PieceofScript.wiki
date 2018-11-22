@@ -22,10 +22,47 @@ Accorting to [PHP DateTime formats](http://php.net/manual/en/datetime.formats.ph
 
 When string is the first operand
 
-    |_. Operation |_. String |_. Integer |_. Float |_. Boolean |_. Array |_. Null |_. Date |
-    | + | Concatination  | Convert to number and sum  | Convert to number and sum  | Is string not empty  | Error  | Error  | Error  |
-    | - | Error  | Convert to number and subtract | Convert to number and subtract  |  |  |  |  |
-    | * |  |  |  |  |  |  |  |
-    | / |  |  |  |  |  |  |  |
-    | ^ |  |  |  |  |  |  |  |
-    | = |  |  |  |  |  |  |  |
+{|
+!Operation \ with:
+!String
+!Integer
+!Float
+!Array
+!Null
+!Date
+|-
+| +
+|Concatenation
+|Convert to number and sum
+|Convert to number and sum
+|Is string not empty
+|Error
+|Error
+|Error
+|-
+| -
+|-
+| *
+|-
+| /
+|-
+| ^
+|-
+| =
+|-
+| !=
+|-
+| >
+|-
+| <
+|-
+| >=
+|-
+| <=
+|-
+| ||
+|-
+| &&
+|-
+| !
+|-
