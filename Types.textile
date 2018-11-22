@@ -22,11 +22,10 @@ Accorting to [PHP DateTime formats](http://php.net/manual/en/datetime.formats.ph
 
 When string is the first operand
 
-    | Operation | String | Integer | Float | Boolean | Array | Null | Date |
-    |------------|------------|------------|------------|------------|
-    | FOLLOW | 1 | Alice | Bob | Alice follows Bob |
-    | FOLLOWED_BY | 2 | Bob | Alice | Bob is followed by Alice |
-    | BLACKLIST | 4 | Alice | Bob | Alice add Bob to black list |
-    | BLACKLISTED_BY | 8 | Bob | Alice | Bob is added to black list by Alice |
-    | FOLLOW_REQUEST | 16 | Alice | Bob | Alice request Bob's permission to follow him |
-    | FOLLOW_REQUESTED_BY | 32 | Bob | Alice | Bob got request from Alice to follow him |
+    |_. Operation |_. String |_. Integer |_. Float |_. Boolean |_. Array |_. Null |_. Date |
+    | + |  |  |  |  |  |  |  |
+    | - |  |  |  |  |  |  |  |
+    | * |  |  |  |  |  |  |  |
+    | / |  |  |  |  |  |  |  |
+    | ^ |  |  |  |  |  |  |  |
+    | = |  |  |  |  |  |  |  |
