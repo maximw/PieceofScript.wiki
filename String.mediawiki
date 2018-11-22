@@ -36,7 +36,7 @@ When string is the first operand
 |Concatenation
 |Convert to number and sum
 |Convert to number and sum
-|Convert to boolean and or
+|Convert to boolean and "||"
 |Error
 |Error
 |Error
@@ -45,7 +45,7 @@ When string is the first operand
 |Error
 |Convert to number and subtract
 |Convert to number and subtract
-|Is string not empty
+|Error
 |Error
 |Error
 |Error
@@ -54,7 +54,7 @@ When string is the first operand
 |Error
 |Convert to number and multiply
 |Convert to number and multiply
-|Convert to boolean and and
+|Convert to boolean and "&&"
 |Error
 |Error
 |Error
@@ -114,13 +114,48 @@ When string is the first operand
 |Error
 |-
 | >=
+|Lexicographical compare
+|Convert to number and compare
+|Convert to number and compare
+|Error
+|Error
+|Error
+|Error
 |-
 | <=
+|Lexicographical compare
+|Convert to number and compare
+|Convert to number and compare
+|Error
+|Error
+|Error
+|Error
 |-
 | <nowiki>||</nowiki>
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
 |-
 | &&
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
 |-
 | !
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
+|Convert to boolean
 |-
 |}
