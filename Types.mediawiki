@@ -27,6 +27,7 @@ When string is the first operand
 !String
 !Integer
 !Float
+!Boolean
 !Array
 !Null
 !Date
@@ -35,34 +36,91 @@ When string is the first operand
 |Concatenation
 |Convert to number and sum
 |Convert to number and sum
-|Is string not empty
+|Convert to boolean and or
 |Error
 |Error
 |Error
 |-
 | -
+|Error
+|Convert to number and subtract
+|Convert to number and subtract
+|Is string not empty
+|Error
+|Error
+|Error
 |-
-| *
+|<nowiki>*</nowiki>
+|Error
+|Convert to number and multiply
+|Convert to number and multiply
+|Convert to boolean and and
+|Error
+|Error
+|Error
 |-
 | /
+|Error
+|Convert to number and divide
+|Convert to number and divide
+|Error
+|Error
+|Error
+|Error
 |-
 | ^
+|Error
+|Convert to number and exponent
+|Convert to number and exponent
+|Error
+|Error
+|Error
+|Error
 |-
 | =
+|True if strings are equal
+|Convert to number and compare
+|Convert to number and compare
+|Error
+|Error
+|Error
+|Error
 |-
 | !=
+|Lexicographical compare
+|Convert to number and compare
+|Convert to number and compare
+|Error
+|Error
+|Error
+|Error
 |-
 | >
+|Lexicographical compare
+|Convert to number and compare
+|Convert to number and compare
+|Error
+|Error
+|Error
+|Error
 |-
 | <
+|Lexicographical compare
+|Convert to number and compare
+|Convert to number and compare
+|Error
+|Error
+|Error
+|Error
 |-
 | >=
 |-
 | <=
 |-
-| ||
+| <nowiki>||</nowiki>
 |-
 | &&
 |-
 | !
 |-
+|}
