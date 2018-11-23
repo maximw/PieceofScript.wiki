@@ -1,11 +1,17 @@
+***
+#### Conversion to other types
 
- string | 123 |
- --- | --- |
- integer |  3434 |
- dgdfg |  34dfgdfgdfgdfg34 \| |
+Type | Description
+--- | ---
+ String | As decimal representation of a number 
+ Number |  -
+ Boolean | False is 0, else True 
+ Array | Error 
+ Null | Error
+ Date | As timestamp with microseconds if case of float
 
 ***
-### Operations with other types
+#### Operations with other types
 <code>\<integer\> op1 \<operation\> \<type\> op2</code>
 
 operation\type | String | Integer | Float | Boolean | Array | Null | Date
