@@ -29,6 +29,6 @@ operation\type | String | Number | Boolean | Array | Null | Date
 \< |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
 \>= |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
 \<= |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
-\|\| |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean
-&& |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean
+\|\| |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
+&& |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
 
