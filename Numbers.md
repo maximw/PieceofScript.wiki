@@ -1,5 +1,5 @@
 ***
-#### Conversion to other types
+#### Conversion to other types and unary operations
 
 Type | Description
 --- | ---
