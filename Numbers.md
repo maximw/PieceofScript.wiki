@@ -9,7 +9,8 @@ Type | Description
  Array | Error 
  Null | Error
  Date | As timestamp with microseconds if case of float
-
+ ! | True if 0, else False 
+As array key | As integer key or convert to String key if float
 ***
 #### Operations with other types
 <code>\<integer\> op1 \<operation\> \<type\> op2</code>
