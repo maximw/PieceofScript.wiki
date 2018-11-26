@@ -17,11 +17,11 @@ As array key | As integer key or convert to String key if float
 
 operation\type | String | Number | Boolean | Array | Null | Date
 --- | --- | --- | --- | --- | --- | --- 
-\+| Convert op2 to Number |- |Convert op1 to Boolean |Error |Error |Error
-\-|Error |- |Error |Error |Error |Error 
-\*|Error |- |Convert op1 to Boolean |Error |Error |Error
-/ |Error |- |Error |Error |Error |Error 
-^ |Error |- |Error |Error |Error |Error 
+\+| Convert op2 to Number |- |Error |Error |Error |Error
+\-|Convert op2 to Number |- |Error |Error |Error |Error 
+\*|Convert op2 to Number |- |Error |Error |Error |Error
+/ |Convert op2 to Number |- |Error |Error |Error |Error 
+^ |Convert op2 to Number |- |Error |Error |Error |Error 
 == |Convert op2 to Number |- |Error |Error |Error |Error
 != |Convert op2 to Number |- |Error |Error |Error |Error
 \> |Convert op2 to Number |- |Error |Error |Error |Error
