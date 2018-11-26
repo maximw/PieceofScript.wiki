@@ -10,21 +10,21 @@ Also the _array[key]_ syntax is possible.
 
 Type | Description
 --- | ---
- String | As decimal representation of a number 
- Number |  -
- Boolean | False if 0, else True 
- Array | Error 
+ String | Error
+ Number |  Error
+ Boolean | If empty array True, else False 
+ Array | - 
  Null | Error
- Date | As timestamp with microseconds if case of float
- ! | True if 0, else False 
-As array key | As integer key or convert to String key if float
+ Date | Error
+ ! | If empty array True, else False
+As array key | Error
 ***
 #### Operations with other types
-<code>\<number\>**op1** **\<operation\>** \<type\>**op2**</code>
+<code>\<array\>**op1** **\<operation\>** \<type\>**op2**</code>
 
 operation\type | String | Number | Boolean | Array | Null | Date
 --- | --- | --- | --- | --- | --- | --- 
-\+| Convert op2 to Number |- |Error |Error |Error |Error
+\+|Error |Error |Error |Error |[Array merge](http://php.net/manual/en/function.array-merge.php) |Error
 \-|Convert op2 to Number |- |Error |Error |Error |Error 
 \*|Convert op2 to Number |- |Error |Error |Error |Error
 / |Convert op2 to Number |- |Error |Error |Error |Error 
