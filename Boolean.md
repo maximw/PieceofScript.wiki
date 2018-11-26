@@ -1,3 +1,5 @@
+To specify a Boolean literal, use case-insensitive constants _true_ or _false_.
+
 ***
 #### Conversion to other types and unary operations
 
