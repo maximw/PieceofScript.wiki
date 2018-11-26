@@ -13,7 +13,7 @@ Type | Description
 As array key | As integer key or convert to String key if float
 ***
 #### Operations with other types
-<code>\<integer\> op1 \<operation\> \<type\> op2</code>
+<code>\<number\> op1 \<operation\> \<type\> op2</code>
 
 operation\type | String | Number | Boolean | Array | Null | Date
 --- | --- | --- | --- | --- | --- | --- 
