@@ -24,17 +24,17 @@ As array key | Error
 
 operation\type | String | Number | Boolean | Array | Null | Date
 --- | --- | --- | --- | --- | --- | --- 
-\+|Error |Error |Error |Error |[Array merge](http://php.net/manual/en/function.array-merge.php) |Error
-\-|Convert op2 to Number |- |Error |Error |Error |Error 
-\*|Convert op2 to Number |- |Error |Error |Error |Error
-/ |Convert op2 to Number |- |Error |Error |Error |Error 
-^ |Convert op2 to Number |- |Error |Error |Error |Error 
-== |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
-!= |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
-\> |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
-\< |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
-\>= |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
-\<= |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
+\+|Error |Error |Error |[Array merge](http://php.net/manual/en/function.array-merge.php) |Error |Error
+\-|Error |Error |Error |Error |Error |Error 
+\*|Error |Error |Error |Error |Error |Error
+/ |Error |Error |Error |Error |Error |Error 
+^ |Error |Error |Error |Error |Error |Error 
+== |Error |Error |Error |Error |Error |Error
+!= |Error |Error |Error |Error |Error |Error
+\> |Error |Error |Error |Error |Error |Error
+\< |Error |Error |Error |Error |Error |Error
+\>= |Error |Error |Error |Error |Error |Error
+\<= |Error |Error |Error |Error |Error |Error
 \|\| |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean
 && |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean
 
