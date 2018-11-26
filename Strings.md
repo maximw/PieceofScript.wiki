@@ -27,79 +27,10 @@ Operation \ with |String |Number |Boolean |Array |Null |Date
 / |Error |Convert op1 to Number |Error |Error |Error |Error
 ^ |Error |Convert op1 to Number |Error |Error |Error |Error
 == |True if strings are equal |Convert op1 to Number |Error |Error |Error |Error
-
-
-|-
-| !=
-|Lexicographical compare
-|Convert to number and compare
-|Convert to number and compare
-|Error
-|Error
-|Error
-|Error
-|-
-| >
-|Lexicographical compare
-|Convert to number and compare
-|Convert to number and compare
-|Error
-|Error
-|Error
-|Error
-|-
-| <
-|Lexicographical compare
-|Convert to number and compare
-|Convert to number and compare
-|Error
-|Error
-|Error
-|Error
-|-
-| >=
-|Lexicographical compare
-|Convert to number and compare
-|Convert to number and compare
-|Error
-|Error
-|Error
-|Error
-|-
-| <=
-|Lexicographical compare
-|Convert to number and compare
-|Convert to number and compare
-|Error
-|Error
-|Error
-|Error
-|-
-| <nowiki>||</nowiki>
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|-
-| &&
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|-
-| !
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|Convert to boolean
-|-
-|}
+!= |Lexicographical compare |Convert op1 to Number |Error |Error |Error |Error
+\> |Lexicographical compare |Convert op1 to Number |Error |Error |Error |Error
+\< |Lexicographical compare |Convert op1 to Number |Error |Error |Error |Error
+\>= |Lexicographical compare |Convert op1 to Number |Error |Error |Error |Error
+\<= |Lexicographical compare |Convert op1 to Number |Error |Error |Error |Error
+\|\| |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean
+&& |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean
