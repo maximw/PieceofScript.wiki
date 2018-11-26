@@ -22,11 +22,13 @@ operation\type | String | Number | Boolean | Array | Null | Date
 \*|Convert op2 to Number |- |Error |Error |Error |Error
 / |Convert op2 to Number |- |Error |Error |Error |Error 
 ^ |Convert op2 to Number |- |Error |Error |Error |Error 
-== |Convert op2 to Number |- |Error |Error |Error |Error
-!= |Convert op2 to Number |- |Error |Error |Error |Error
-\> |Convert op2 to Number |- |Error |Error |Error |Error
-\< |Convert op2 to Number |- |Error |Error |Error |Error
-\>= |Convert op2 to Number |- |Error |Error |Error |Error
-\<= |Convert op2 to Number |- |Error |Error |Error |Error
+== |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
+!= |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
+\> |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
+\< |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
+\>= |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
+\<= |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
 \|\| |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean
 && |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean
+
+Conversion one of operands to other type means that operation will be evaluating after conversion. 
