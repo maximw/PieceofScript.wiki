@@ -10,7 +10,7 @@ Type | Description
  Null | Error
  Date | As timestamp with microseconds if case of float
  ! | True if 0, else False 
-As array key | As integer key or convert to String key if float
+As array key | As rounded to integer
 ***
 #### Operations with other types
 <code>\<number\>**op1** **\<operation\>** \<type\>**op2**</code>
