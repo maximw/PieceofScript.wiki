@@ -7,7 +7,7 @@
 
 **toDate**($var) <i>Date</i> - conversion to Date
 
-**unset**($var) <i>Null</i> - removes variable from context or removes element of array.
+**unset**($var) <i>Null</i> - remove variable from context or removes element of array.
 
 **similar**($var, $sample) <i>Boolean</i> - return <i>true</i>, if arguments are the same scalar type. If <i>$var</i> is an Array, all the string keys in <i>$sample</i>, have to exists in <i>$var</i> with the same type.
 
@@ -15,9 +15,13 @@
 
 ## Numbers related
 **round**($number, $precision = 0) <i>Number</i> - обычное округление до нужной точности.
+
 **floor**($number, $precision = 0) <i>Number</i> - округление вниз до нужной точности.
+
 **ceil**($number, $precision = 0) <i>Number</i> - округление вверх до нужной точности.
+
 **max**($number1, $number2, ... $numberN) <i>Number</i> - максимальное из переданных чисел.
+
 **min**($number1, $number2, ... $numberN) <i>Number</i> - минимальное из переданных чисел.
 
 ## String related
@@ -43,7 +47,7 @@
 <h4>Обработка дат:</h4>
 <b>dateFormat</b>($date, $format) <i>String</i> - format Date (<a href="http://php.net/manual/en/datetime.formats.php">details</a>).
 
-<h4>Генерация случайных тестовых данных:</h4>
+<h4>Random and Faker:</h4>
 <b>Random\Date</b>($min, $max, $withTime) <i>Date</i> - случайная дата от $min до $max включительно, если $withTime = true, то будет и случайное время, иначе полночь.
 <b>Random\Choice</b>($value1, $weight1, $value2, $weight2,...  $valueN, $weightN) - можно передать любое четное количество аргументов, вернет $valueN c вероятностью  $weightN / "сумма всех весов"
 <b>Faker\Integer</b>($min, $max) <i>Number</i> - случайное целое от $min до $max включительно
