@@ -22,7 +22,7 @@
 
 ## String related
 
-<b>length</b>($string) <i>Number</i> - return string length in UTF-8 encoding.
+<b>size</b>($string) <i>Number</i> - return string length in UTF-8 encoding.
 
 <b>regex</b>($string, $regex) <i>Boolean</i> - проверка строки на <a href="http://php.net/manual/en/pcre.pattern.php">регулярное выражение</a>.
 
