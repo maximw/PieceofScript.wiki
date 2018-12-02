@@ -38,7 +38,7 @@
 
 **replaceString**($searchFor, $replaceWith, $inString) <i>String</i> - Replace $searchFor with $replaceWith in $inString
 
-**findString**($searchFor, $inString) <i>Number</i> or _Boolean_ - Find position $searchFor in $inString, or false if not found.
+**findString**($searchFor, $inString, $offset) <i>Number</i> or _Boolean_ - Find position $searchFor in $inString from $offset position, or false if not found.
 
 ## Array related
 
