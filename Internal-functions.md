@@ -49,9 +49,15 @@
 
 <h4>Random and Faker:</h4>
 <b>Random\Date</b>($min, $max, $withTime) <i>Date</i> - случайная дата от $min до $max включительно, если $withTime = true, то будет и случайное время, иначе полночь.
+
 <b>Random\Choice</b>($value1, $weight1, $value2, $weight2,...  $valueN, $weightN) - можно передать любое четное количество аргументов, вернет $valueN c вероятностью  $weightN / "сумма всех весов"
+
 <b>Faker\Integer</b>($min, $max) <i>Number</i> - случайное целое от $min до $max включительно
+
 <b>Faker\Char</b>($min, $max) <i>String</i> - случайный символ от $min до $max включительно
+
 <b>Faker\String</b>($min, $max) <i>String</i> - случайную строку из символов a-z дилной от $min до $max включительно
+
 <b>Faker\Name</b>() <i>String</i> - случаное имя
+
 <b>Faker\Email</b>() <i>String</i> - случайный email
