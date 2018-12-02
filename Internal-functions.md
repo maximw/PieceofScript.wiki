@@ -16,10 +16,6 @@
 ## Numbers related
 **round**($number, $precision = 0) <i>Number</i> - обычное округление до нужной точности.
 
-**floor**($number, $precision = 0) <i>Number</i> - округление вниз до нужной точности.
-
-**ceil**($number, $precision = 0) <i>Number</i> - округление вверх до нужной точности.
-
 **max**($number1, $number2, ... $numberN) <i>Number</i> - максимальное из переданных чисел.
 
 **min**($number1, $number2, ... $numberN) <i>Number</i> - минимальное из переданных чисел.
