@@ -13,12 +13,14 @@
 
 <b>identical</b>($var, $sample) <i>Boolean</i> - more strict <i>similar()</i>, with additional backward condition that all string keys in <i>$var</i> have to exists in <i>$sample</i>. In other words, all the elements of <i>$var</i> have pair in <i>$sample</i> with the same type.
 
+**max**($var1, $var2, ... $varN) <i>any</i> - returns maximal of values, if they are comparable.
+
+**min**($var1, $var2, ... $varN) <i>any</i> - returns minimal of values, if they are comparable.
+
 ## Numbers related
 **round**($number, $precision = 0) <i>Number</i> - обычное округление до нужной точности.
 
-**max**($number1, $number2, ... $numberN) <i>Number</i> - максимальное из переданных чисел.
 
-**min**($number1, $number2, ... $numberN) <i>Number</i> - минимальное из переданных чисел.
 
 ## String related
 
@@ -37,6 +39,7 @@
 **findString**($searchFor, $inString, $offset) <i>Number</i> or _Boolean_ - Find position $searchFor in $inString from $offset position, or false if not found.
 
 ## Array related
+<b>array</b>($var1, $var2, ... $varN) <i>Array</i> - returns array with given arguments
 
 <b>size</b>($array) <i>Number</i> - returns array size
 
