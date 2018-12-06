@@ -4,6 +4,7 @@ In case of non-negative integer or _/[a-z][a-z0-9\_]*/i_-string keys, dot-notati
 `$array.element.10`
 
 Also the _array[key]_ syntax and mixed is possible.
+
 `$array.0.["element name"][$i + 1].one_more_key`
 
 ***
