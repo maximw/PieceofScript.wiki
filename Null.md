@@ -1,17 +1,17 @@
 Null value means variable has no any special value.
 
 
-#### Conversion to other types and unary operations
+#### Conversion to other types, unary operations, using as a key to access array element
 
 Type | Description
 --- | ---
  String | Error 
  Number | Error
- Boolean | False
+ Boolean | Always False
  Array | Error 
- Null | -
+ Null | As is
  Date | Error
- ! | True
+ ! | Always True
 As array key | Error
 
 #### Operations with other types
