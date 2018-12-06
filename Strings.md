@@ -17,7 +17,7 @@ Type | Description
 As array key | As is
 ***
 #### Operations with other types
-<code>\<string\>**op1** **\<operation\>** \<type\>**op2**</code>
+<code>\<String\>**op1** **\<operation\>** \<type\>**op2**</code>
 
 Operation \ with |String |Number |Boolean |Array |Null |Date
 ---|---|---|---|---|---|---
