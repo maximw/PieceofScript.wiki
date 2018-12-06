@@ -14,7 +14,7 @@ Type | Description
 --- | ---
  String | Error
  Number |  Error
- Boolean | If empty array True, else False 
+ Boolean | If empty array False, else True 
  Array | As is 
  Null | Error
  Date | Error
