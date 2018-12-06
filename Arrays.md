@@ -22,7 +22,7 @@ Type | Description
 As array key | Error
 ***
 #### Operations with other types
-<code>\<array\>**op1** **\<operation\>** \<type\>**op2**</code>
+<code>\<Array\>**op1** **\<operation\>** \<type\>**op2**</code>
 
 operation\type | String | Number | Boolean | Array | Null | Date
 --- | --- | --- | --- | --- | --- | --- 
