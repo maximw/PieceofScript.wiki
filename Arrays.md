@@ -8,7 +8,7 @@ Also the _array[key]_ syntax and mixed is possible.
 `$array.0.["element name"][$i + 1].one_more_key`
 
 ***
-#### Conversion to other types and unary operations
+#### Conversion to other types, unary operations, using as a key to access array element
 
 Type | Description
 --- | ---
