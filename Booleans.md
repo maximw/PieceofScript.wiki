@@ -7,16 +7,16 @@ Type | Description
 --- | ---
  String | Error 
  Number |  Error
- Boolean | -
+ Boolean | As is
  Array | Error 
  Null | Error
  Date | Error
-! | -
+! | Opposite value
 As array key | Error
 
 ***
 #### Operations with other types
-<code>\<boolean\>**op1** **\<operation\>** \<type\>**op2**</code>
+<code>\<Boolean\>**op1** **\<operation\>** \<type\>**op2**</code>
 
 operation\type | String | Number | Boolean | Array | Null | Date
 --- | --- | --- | --- | --- | --- | --- 
