@@ -7,7 +7,9 @@ I.e. _'now', '2008-08-07 18:11:31', 'last day of next month'_
 Date have some options on configuration:
 
 default_timezone - default [timezone name](http://php.net/manual/en/timezones.php)
+
 date_format_string - default format of Date when it is converted to String
+
 date_format_key - - default format of Date when it is converted to String in context of using as array key
 
 
