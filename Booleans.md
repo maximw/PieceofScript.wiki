@@ -1,7 +1,7 @@
 To specify a Boolean literal, use case-insensitive constants _true_ or _false_.
 
 ***
-#### Conversion to other types and unary operations
+#### Conversion to other types and unary operations, using as a key to access array element
 
 Type | Description
 --- | ---
