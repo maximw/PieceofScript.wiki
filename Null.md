@@ -15,7 +15,7 @@ Type | Description
 As array key | Error
 
 #### Operations with other types
-<code>\<number\>**op1** **\<operation\>** \<type\>**op2**</code>
+<code>\<Null\>**op1** **\<operation\>** \<type\>**op2**</code>
 
 operation\type | String | Number | Boolean | Array | Null | Date
 --- | --- | --- | --- | --- | --- | --- 
