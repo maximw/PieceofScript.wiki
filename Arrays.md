@@ -2,6 +2,7 @@ Arrays are very similar to [PHP Arrays](http://php.net/manual/en/language.types.
 
 In case of non-negative integer or _/[a-z][a-z0-9\_]*/i_-string keys, dot-notation can be used to access array element:
 `$array.element.10`
+
 Also the _array[key]_ syntax is possible.
 `$array["element name"][$i + 1]`
 
