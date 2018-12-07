@@ -22,7 +22,7 @@
 
 
 
-## String related
+## Strings related
 
 <b>size</b>($string) <i>Number</i> - return string length in UTF-8 encoding.
 
@@ -38,7 +38,7 @@
 
 **findString**($searchFor, $inString, $offset) <i>Number</i> or _Boolean_ - Find position $searchFor in $inString from $offset position, or false if not found.
 
-## Array related
+## Arrays related
 <b>array</b>($var1, $var2, ... $varN) <i>Array</i> - returns array with given arguments
 
 <b>size</b>($array) <i>Number</i> - returns array size
@@ -47,7 +47,7 @@
 
 <b>slice</b>($array, $offset, $length) <i>Array</i> - return _$length_ elements of array started from $offset  (<a href="http://php.net/manual/en/function.array-slice.php">details</a>).
 
-<h4>Обработка дат:</h4>
+## Dates related
 <b>dateFormat</b>($date, $format) <i>String</i> - format Date (<a href="http://php.net/manual/en/datetime.formats.php">details</a>).
 
 <h4>Random and Faker:</h4>
