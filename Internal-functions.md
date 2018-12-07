@@ -50,16 +50,19 @@
 ## Dates related
 <b>dateFormat</b>($date, $format) <i>String</i> - format Date (<a href="http://php.net/manual/en/datetime.formats.php">details</a>).
 
-<h4>Random and Faker:</h4>
+## Random
 <b>Random\Date</b>($min, $max, $withTime) <i>Date</i> - случайная дата от $min до $max включительно, если $withTime = true, то будет и случайное время, иначе полночь.
 
 <b>Random\Choice</b>($value1, $weight1, $value2, $weight2,...  $valueN, $weightN) - можно передать любое четное количество аргументов, вернет $valueN c вероятностью  $weightN / "сумма всех весов"
 
-<b>Faker\Integer</b>($min, $max) <i>Number</i> - случайное целое от $min до $max включительно
+## fzaninotto/Faker
+<b>Faker\Name</b>() <i>String</i> - random name, i.e. "Lucy Cechtelar"
 
-<b>Faker\Char</b>($min, $max) <i>String</i> - случайный символ от $min до $max включительно
+<b>Faker\Address()</b>() <i>String</i> - random address, i.e. "426 Jordy Lodge Cartwrightshire, SC 88120-6700"
 
-<b>Faker\String</b>($min, $max) <i>String</i> - случайную строку из символов a-z дилной от $min до $max включительно
+<b>Faker\Word</b>($min, $max) <i>String</i> - random one word
+
+<b>Faker\Words</b>($count = 3, $asText = false) <i>String or Array</i> - if $asText true returns String, else Array size $count of random words
 
 <b>Faker\Name</b>() <i>String</i> - случаное имя
 
