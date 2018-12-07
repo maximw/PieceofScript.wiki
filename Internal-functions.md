@@ -51,13 +51,37 @@
 <b>dateFormat</b>($date, $format) <i>String</i> - format Date (<a href="http://php.net/manual/en/datetime.formats.php">details</a>).
 
 ## Random
-<b>Random\Date</b>($min, $max, $withTime) <i>Date</i> - случайная дата от $min до $max включительно, если $withTime = true, то будет и случайное время, иначе полночь.
+<b>random\Date</b>($min, $max, $withTime) <i>Date</i> - случайная дата от $min до $max включительно, если $withTime = true, то будет и случайное время, иначе полночь.
 
-<b>Random\ChoiceValue</b>($value1, $weight1, $value2, $weight2,...  $valueN, $weightN) - returns $valueM with probability   $weightM / sum($weight1, ..., $weightN)
+<b>random\choiceValue</b>($value1, $weight1, $value2, $weight2,...  $valueN, $weightN) - returns $valueM with probability   $weightM / sum($weight1, ..., $weightN)
 
-<b>Random\Choice</b>($arrayValues, $arrayWeights) - like _Random\ChoiceValue()_, but arguments are passed as Arrays 
+<b>random\choice</b>($arrayValues, $arrayWeights = array(1, 1, ..., 1)) - like <i>random\choiceValue()<i>, but arguments are passed as Arrays 
 
 ## fzaninotto/Faker
+<b>faker\randomDigit</b>() <i>Number</i> - returns random number from 0 to 9
+
+<b>faker\randomDigitPositive</b>() - <i>Number</i> - returns random number from 1 to 9
+
+<b>faker\randomNumber</b>($digitsCount = NULL, $strict = false) <i>Number</i> - returns random number with $digitsCount digits or less, if $strict == false
+
+<b>faker\randomFloat</b>($digitsCount = NULL, $min = 0, $max = NULL) <i>Number</i> - returns random float number with $digitsCount digits include integer and fractional parts, between $min and $max
+
+<b>faker\numberBetween</b>($min = 0, $max = NULL) <i>Number</i> - returns random integer number between $min and $max
+
+<b>faker\randomLetter</b>() <i>String</i> - returns random letter
+
+<b>faker\randomElements</b>($array, $count = 1) <i>String</i> - returns randomly ordered subsequence of a provided array
+
+<b>faker\shuffle</b>($value) <i>String or Array</i> - returns shuffled letters of given string or elements of given array
+
+<b>faker\numerify</b>('Hello ###') <i>String</i> - returns //'Hello 609'
+numerify('Hello ###') // 'Hello 609'
+lexify('Hello ???') // 'Hello wgt'
+bothify('Hello ##??') // 'Hello 42jz'
+asciify('Hello ***') // 'Hello R6+'
+regexify('[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,4}'); // sm0@y8k96a.ej
+
+
 <b>Faker\Name</b>() <i>String</i> - random name, i.e. "Lucy Cechtelar"
 
 <b>Faker\Address</b>() <i>String</i> - random address, i.e. "426 Jordy Lodge Cartwrightshire, SC 88120-6700"
