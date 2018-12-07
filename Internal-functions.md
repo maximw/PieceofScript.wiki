@@ -74,13 +74,15 @@
 
 <b>faker\shuffle</b>($value) <i>String or Array</i> - returns shuffled letters of given string or elements of given array
 
-<b>faker\numerify</b>('Hello ###') <i>String</i> - returns //'Hello 609'
-numerify('Hello ###') // 'Hello 609'
-lexify('Hello ???') // 'Hello wgt'
-bothify('Hello ##??') // 'Hello 42jz'
-asciify('Hello ***') // 'Hello R6+'
-regexify('[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,4}'); // sm0@y8k96a.ej
+<b>faker\numerify</b>("Hello ###") <i>String</i> - replace symbol "#" with random digits, i.e. 'Hello 609'
 
+<b>faker\lexify</b>("Hello ???") <i>String</i> - replace symbol "?" with random letters, i.e. 'Hello wgt'
+
+<b>faker\lexify</b>("Hello ##??") <i>String</i> - replace symbols "#" with random digits and "?" with random letters, i.e. 'Hello 42jz'
+
+<b>faker\lexify</b>("Hello ***") <i>String</i> - replace symbols "#" with random ASCII chars, i.e. 'Hello R6+'
+
+<b>faker\regexify</b>("[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,4}") <i>String</i> - return random string fit to given regex
 
 <b>Faker\Name</b>() <i>String</i> - random name, i.e. "Lucy Cechtelar"
 
