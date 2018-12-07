@@ -24,7 +24,7 @@
 
 ## Strings related
 
-<b>size</b>($string) <i>Number</i> - return string length in UTF-8 encoding.
+<b>length</b>($string) <i>Number</i> - return string length in UTF-8 encoding.
 
 <b>regex</b>($string, $regex) <i>Boolean</i> - returns true if $string matches to  <a href="http://php.net/manual/en/pcre.pattern.php">$regex</a>.
 
@@ -41,7 +41,7 @@
 ## Arrays related
 <b>array</b>($var1, $var2, ... $varN) <i>Array</i> - returns array with given arguments
 
-<b>size</b>($array) <i>Number</i> - returns array size
+<b>length</b>($array) <i>Number</i> - returns array length
 
 <b>keys</b>($array) <i>Array</i> - return array keys
 
