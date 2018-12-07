@@ -53,16 +53,29 @@
 ## Random
 <b>Random\Date</b>($min, $max, $withTime) <i>Date</i> - случайная дата от $min до $max включительно, если $withTime = true, то будет и случайное время, иначе полночь.
 
-<b>Random\Choice</b>($value1, $weight1, $value2, $weight2,...  $valueN, $weightN) - returns $valueM with probability   $weightM / sum($weight1, ..., $weightN)
+<b>Random\ChoiceValue</b>($value1, $weight1, $value2, $weight2,...  $valueN, $weightN) - returns $valueM with probability   $weightM / sum($weight1, ..., $weightN)
+
+<b>Random\Choice</b>($arrayValues, $arrayWeights) - like _Random\ChoiceValue()_, but arguments are passed as Arrays 
 
 ## fzaninotto/Faker
 <b>Faker\Name</b>() <i>String</i> - random name, i.e. "Lucy Cechtelar"
 
-<b>Faker\Address()</b>() <i>String</i> - random address, i.e. "426 Jordy Lodge Cartwrightshire, SC 88120-6700"
+<b>Faker\Address</b>() <i>String</i> - random address, i.e. "426 Jordy Lodge Cartwrightshire, SC 88120-6700"
 
-<b>Faker\Word</b>($min, $max) <i>String</i> - random one word
+<b>Faker\Word</b>() <i>String</i> - random one word
 
-<b>Faker\Words</b>($count = 3, $asText = false) <i>String or Array</i> - if $asText true returns String, else Array size $count of random words
+<b>Faker\Words</b>($worsCount = 3, $asText = false) <i>String or Array</i> - if $asText true returns String, else Array size $count of random words
+
+Faker\Sentence($worsCount = 6, $variableNbWords = true) <i>String or Array</i>  // 'Sit vitae voluptas sint non voluptates.'
+
+Faker\Sentences($nb = 3, $asText = false) <i>String or Array</i>              // array('Optio quos qui illo error.', 'Laborum vero a officia id corporis.', 'Saepe provident esse hic eligendi.')
+
+Faker\Paragraph($nbSentences = 3, $randomizeCount = true) <i>String or Array</i> // 'Ut ab voluptas sed a nam. Sint autem inventore aut officia aut aut blanditiis. Ducimus eos odit amet et est ut eum.'
+
+Faker\Paragraphs($nb = 3, $asText = false) <i>String or Array</i>             // array('Quidem ut sunt et quidem est accusamus aut. Fuga est placeat rerum ut. Enim ex eveniet facere sunt.', 'Aut nam et eum architecto fugit repellendus illo. Qui ex esse veritatis.', 'Possimus omnis aut incidunt sunt. Asperiores incidunt iure sequi cum culpa rem. Rerum exercitationem est rem.')
+
+text($maxNbChars = 200)                          // 'Fuga totam reiciendis qui architecto fugiat nemo. Consequatur recusandae qui cupiditate eos quod.'
+
 
 <b>Faker\Name</b>() <i>String</i> - случаное имя
 
