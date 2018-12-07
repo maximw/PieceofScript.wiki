@@ -50,6 +50,8 @@
 ## Dates related
 <b>dateFormat</b>($date, $format) <i>String</i> - format Date (<a href="http://php.net/manual/en/datetime.formats.php">details</a>).
 
+<b>dateModify</b>($date, $relativeFormatString) <i>Date</i> - returns midified $date with given (<a href="http://php.net/manual/en/datetime.formats.relative.php">relative format</a>).
+
 ## Random
 <b>random\Date</b>($min, $max, $withTime) <i>Date</i> - случайная дата от $min до $max включительно, если $withTime = true, то будет и случайное время, иначе полночь.
 
