@@ -16,17 +16,17 @@ As array key | As rounded to integer
 
 operation\type | String | Number | Boolean | Array | Null | Date
 --- | --- | --- | --- | --- | --- | --- 
-\+|Convert op2 to Number |- |Error |Error |Error |Error
-\-|Convert op2 to Number |- |Error |Error |Error |Error 
-\*|Convert op2 to Number |- |Error |Error |Error |Error
-/ |Convert op2 to Number |- |Error |Error |Error |Error 
-^ |Convert op2 to Number |- |Error |Error |Error |Error 
-== |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
-!= |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
-\> |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
-\< |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
-\>= |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
-\<= |Convert op2 to Number |- |Error |Error |Error |Convert op2 to Number
+\+|Error |- |Error |Error |Error |Error
+\-|Error |- |Error |Error |Error |Error 
+\*|Error |- |Error |Error |Error |Error
+/ |Error |- |Error |Error |Error |Error 
+^ |Error |- |Error |Error |Error |Error 
+== |Error |- |Error |Error |Error |Error
+!= |Error |- |Error |Error |Error |Error
+\> |Error |- |Error |Error |Error |Error
+\< |Error |- |Error |Error |Error |Error
+\>= |Error |- |Error |Error |Error |Error
+\<= |Error |- |Error |Error |Error |Error
 \|\| |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean
 && |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean
 
