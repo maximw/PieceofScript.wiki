@@ -25,12 +25,12 @@ operation\type | String | Number | Boolean | Array | Null | Date
 \*|Error |Error |Error |Error |Error |Error
 / |Error |Error |Error |Error |Error |Error 
 ^ |Error |Error |Error |Error |Error |Error 
-== |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
-!= |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
-\> |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
-\< |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
-\>= |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
-\<= |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
+== |Error |Error |- |Error |Error |Error 
+!= |Error |Error |- |Error |Error |Error 
+\> |Error |Error |- |Error |Error |Error 
+\< |Error |Error |- |Error |Error |Error 
+\>= |Error |Error |- |Error |Error |Error
+\<= |Error |Error |- |Error |Error |Error
 \|\| |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
 && |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean |Convert op2 to Boolean
 
