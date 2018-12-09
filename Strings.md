@@ -32,5 +32,5 @@ Operation \ with |String |Number |Boolean |Array |Null |Date
 \< |Lexicographical compare |Error |Error |Error |Error |Error
 \>= |Lexicographical compare |Error |Error |Error |Error |Error
 \<= |Lexicographical compare |Error |Error |Error |Error |Error
-\|\| |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean
-&& |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean
+\|\| |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both  to Boolean |Convert both to Boolean
+&& |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean |Convert both to Boolean
