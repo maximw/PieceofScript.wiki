@@ -21,16 +21,16 @@ As array key | As is
 
 Operation \ with |String |Number |Boolean |Array |Null |Date
 ---|---|---|---|---|---|---
-\+ |Concatenation |Convert op1 to Number|Error |Error |Error |Error
-\- |Error |Convert op1 to Number |Error |Error |Error |Error
-\* |Error |Convert op1 to Number |Error |Error |Error |Error 
-/ |Error |Convert op1 to Number |Error |Error |Error |Error
-^ |Error |Convert op1 to Number |Error |Error |Error |Error
-== |True if strings are equal |Convert op1 to Number |Error |Error |Error |Error
-!= |Lexicographical compare |Convert op1 to Number |Error |Error |Error |Error
-\> |Lexicographical compare |Convert op1 to Number |Error |Error |Error |Error
-\< |Lexicographical compare |Convert op1 to Number |Error |Error |Error |Error
-\>= |Lexicographical compare |Convert op1 to Number |Error |Error |Error |Error
-\<= |Lexicographical compare |Convert op1 to Number |Error |Error |Error |Error
+\+ |Concatenation |Error |Error |Error |Error |Error
+\- |Error |Error |Error |Error |Error |Error
+\* |Error |Error |Error |Error |Error |Error 
+/ |Error |Error |Error |Error |Error |Error
+^ |Error |Error |Error |Error |Error |Error
+== |True if strings are equal |Error |Error |Error |Error |Error
+!= |Lexicographical compare |Error |Error |Error |Error |Error
+\> |Lexicographical compare |Error  |Error |Error |Error |Error
+\< |Lexicographical compare |Error |Error |Error |Error |Error
+\>= |Lexicographical compare |Error |Error |Error |Error |Error
+\<= |Lexicographical compare |Error |Error |Error |Error |Error
 \|\| |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean
 && |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean |Convert op1 to Boolean
