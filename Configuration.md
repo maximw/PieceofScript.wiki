@@ -1,25 +1,27 @@
-Configuration file could be set in command line by <i>--config</i> option or it will be read from <i>./config.yaml</i> from current directory. If config file was not set, default config values.
+Configuration file could be set in command line by `--config` option or it will be read from `./config.yaml` from current directory. If config file was not set, default values will be used.
 
-endpoints_file - file to read API Endpoints definitions from. Default is ./endpoints.yaml
+<b>endpoints_file</b> - file to read API Endpoints definitions from. Default is `./endpoints.yaml`.
 
-endpoints_dir: - directory to search files *.yaml to read API Endpoints definitions from. Default is ./endpoints
+<b>endpoints_dir</b> - directory to search files *.yaml to read API Endpoints definitions from. Default is `./endpoints`.
 
-generators_file: - file to read generators definitions from. Default is ./generators.yaml
+<b>generators_file</b> - file to read generators definitions from. Default is `./generators.yaml`.
 
-generators_dir:  - directory to search files *.yaml to read generetors definitions from. Default is ./generators
+<b>generators_dir</b>  - directory to search files *.yaml to read generetors definitions from. Default is `./generators`.
 
-http_connect_timeout: - HTTP connection timeout in seconds. Default 0 - no timeout
+<b>http_connect_timeout</b> - HTTP connection timeout in seconds. Default `0` - no timeout.
 
-http_read_timeout: - HTTP read timeout in seconds. Default is value of default_socket_timeout PHP ini setting
+<b>http_read_timeout</b> - HTTP read timeout in seconds. Default is value of default_socket_timeout PHP ini setting.
 
-http_max_redirects: - maximal count of HTTP redirects allowed. Default is 0 - no redirects allowed
+<b>http_max_redirects</b> - maximal count of HTTP redirects allowed. Default is `0` - no redirects allowed.
 
-default_date_format: - format to convert Dates to Strings. Default is \DateTime::ISO8601
+<b>current_timestamp</b> - current timestamp. Default is timestamp of moment of config initialization.
 
-default_timezone: - system timezone
+<b>default_date_format</b> - format to convert Dates to Strings. Default is ISO8601 `Y-m-d\TH:i:sO`.
 
-json_max_depth: - 512 -
+<b>default_timezone</b> - one of <a href="https://secure.php.net/manual/en/timezones.php">available timezones</a>. Default is system timezone returned by PHP date_default_timezone_get().
 
-random_seed: - integer seed for initiate random functions. Default value selected randomly.
+<b>json_max_depth</b> - JSON parsing recursion depth. Default is `512`.
 
-faker_locale: en_US
+<b>random_seed</b> - integer seed for initiate random functions. Default value selected randomly.
+
+<b>faker_locale</b> - locale for Faker functions. Default is `en_US`.
